@@ -1,0 +1,6 @@
+{
+  "name": "PixelNexo — Sua ideia. Em movimento.",
+  "description": "Site interativo 3D da PixelNexo (Caetité, Bahia) com ambiente navegável e oficina visual para montar a proposta de layout do seu aplicativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

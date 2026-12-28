@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-studio-deep: #120E26;
+  --color-studio-mid: #1B1440;
+  --color-studio-surface: #1F1844;
+  --color-pixel-yellow: #FAD440;
+  --color-pixel-violet: #7C3AED;
+  --color-pixel-cream: #FFF6E5;
+  --color-pixel-muted: #B6B0D2;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #120E26;
+    color: #FFF6E5;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button,
+  a,
+  input {
+    outline-color: #FAD440;
+  }
+}
+
+.studio-panel {
+  background-color: rgba(18, 14, 38, 0.9);
+  border: 1px solid rgba(255, 246, 229, 0.14);
+}
+
+.studio-panel-strong {
+  background-color: rgba(24, 18, 52, 0.95);
+  border: 1px solid rgba(255, 246, 229, 0.16);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(18, 14, 38, 0.5);
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(182, 176, 210, 0.3);
+  border-radius: 999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(250, 212, 64, 0.6);
+}
